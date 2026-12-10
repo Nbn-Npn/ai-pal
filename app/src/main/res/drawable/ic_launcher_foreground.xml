@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle circular halo -->
+    <path
+        android:fillColor="#1AFFFFFF"
+        android:pathData="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z" />
+
+    <!-- Left soundwave bars (mint accent) -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M31,48 C31,46.6 32.1,45.5 33.5,45.5 C34.9,45.5 36,46.6 36,48 L36,60 C36,61.4 34.9,62.5 33.5,62.5 C32.1,62.5 31,61.4 31,60 Z" />
+    <path
+        android:fillColor="#99F6E4"
+        android:pathData="M39,42 C39,40.6 40.1,39.5 41.5,39.5 C42.9,39.5 44,40.6 44,42 L44,66 C44,67.4 42.9,68.5 41.5,68.5 C40.1,68.5 39,67.4 39,66 Z" />
+
+    <!-- Center microphone capsule (crisp white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 C58.4,34 62,37.6 62,42 L62,56 C62,60.4 58.4,64 54,64 C49.6,64 46,60.4 46,56 L46,42 C46,37.6 49.6,34 54,34 Z" />
+
+    <!-- Microphone U-arc and stand -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M43,55 C43,61.5 47.9,67 54,67 C60.1,67 65,61.5 65,55" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,67 L54,74 M47,74 L61,74" />
+
+    <!-- Right soundwave bars (mint accent) -->
+    <path
+        android:fillColor="#99F6E4"
+        android:pathData="M64,42 C64,40.6 65.1,39.5 66.5,39.5 C67.9,39.5 69,40.6 69,42 L69,66 C69,67.4 67.9,68.5 66.5,68.5 C65.1,68.5 64,67.4 64,66 Z" />
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M72,48 C72,46.6 73.1,45.5 74.5,45.5 C75.9,45.5 77,46.6 77,48 L77,60 C77,61.4 75.9,62.5 74.5,62.5 C73.1,62.5 72,61.4 72,60 Z" />
+
+    <!-- AI spark dot at top-right -->
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M71,31 L72.4,34.6 L76,36 L72.4,37.4 L71,41 L69.6,37.4 L66,36 L69.6,34.6 Z" />
+</vector>
